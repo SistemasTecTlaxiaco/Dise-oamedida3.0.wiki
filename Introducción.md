@@ -10,12 +10,14 @@ estratégica y la viabilidad técnica. A medida que nos adentramos en este anál
 revelarán las herramientas y metodologías clave que facilitan la articulación y 
 consecución de objetivos, brindando una perspectiva integral sobre cómo trazar el 
 curso hacia el rendimiento óptimo del sistema. 
+
 En un mundo cada vez más digitalizado y en constante evolución, la presencia en 
 línea se ha convertido en un componente esencial para el éxito de cualquier 
 empresa. En este caso que hemos trabajo en un proyecto de con la web 3.0 se está 
 llevando a cabo la definición de los requerimientos que tendrá los esenciales para el 
 sistema. Este informe documenta el proceso de planificación y especificación del 
 proyecto. 
+
 Durante el proceso del proyecto, emos aplicar los conocimientos teóricos adquiridos 
 en sus cursos y se comprometió con la tarea de abordar problemas y desafíos reales 
 que requieren una solución tecnológica. 
