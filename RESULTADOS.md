@@ -1,0 +1,2 @@
+Nuestras resultados de esta práctica son los de los avances que se deberá  llevar a cabo, fue que logramos adquirir los requerimientos para la documentación de la DApp de la sastrería, con Enterprise Architect y siguiendo la metodología de recopilación de requisitos de sistemas software, se crearon modelos UML que abarcaron todos los requisitos funcionales, los no funcionales y de información.  
+Con los cuestionarios aplicados a los clientes y los usuarios se recopilo mucha informacion que gracias a ellos puedo implantar más ideas a nuestra DApp.
