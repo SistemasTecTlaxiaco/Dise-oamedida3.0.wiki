@@ -1,73 +1,139 @@
-lustración 1 objetivos del sistema................................................................................................. 6
+Contenido
 
-Ilustración 2 Requerimiento de información................................................................................. 7
+INTRODUCCIÓN	4
 
-Ilustración 3 • RI-01 Información de los datos de los clientes........................................................ 7
+OBJETIVO	5
 
-Ilustración 4• RI-02 Información de los datos de ventas............................................................. 8
+Objetivo general:	5
 
-Ilustración 5 RI-03 Información de los datos de los usuarios........................................................... 9
+Objetivos específicos:	5
 
-Ilustración 6 • RI-04 Información de los datos del negocio.......................................................... 10
+MATERIAL	5
 
-Ilustración 7 Objetivos del sistema .............................................................................................. 11
+PROCEDIMIENTOS	5
 
-Ilustración 8 1. OBJ-01 Gestionar Clientes..................................................................................... 11
+Objetivos del sistema	8
 
-Ilustración 9 subsistema de gestión de cliente .......................................................................... 12
+Requerimientos De Información	8
 
-Ilustración 10 Gestionar Bonificación ............................................................................................... 12
+RI-01   Información de los datos del cliente	9
 
-Ilustración 11..................................................................................................................................... 13
+RI-02   Información de los datos de usuario	9
 
-Ilustración 12..................................................................................................................................... 13
+RI-03 Información de los datos del diseño	10
 
-Ilustración 13..................................................................................................................................... 13
+RI-04 Información de los datos del ventas	11
 
-Ilustración 14..................................................................................................................................... 14
+RI-05 Información de los datos de bonificación.	11
 
-Ilustración 15..................................................................................................................................... 14
+RI-06 Información de los datos de pedidos.	12
 
-Ilustración 16..................................................................................................................................... 15
+RI-06 Información de los datos del proveedor	13
 
-Ilustración 17..................................................................................................................................... 16
+Objetivos del sistema	14
 
-Ilustración 18..................................................................................................................................... 17
+OBJ-01 Gestionar Clientes	15
 
-Ilustración 19..................................................................................................................................... 18
+OBJ-02   Gestionar Usuario	15
 
-Ilustración 20..................................................................................................................................... 19
+OBJ-03 Gestionar Diseños	15
 
-Ilustración 21..................................................................................................................................... 19
+OBJ-04 Gestionar Ventas	15
 
-Ilustración 22..................................................................................................................................... 20
+OBJ-05 Gestionar Bonificación	16
 
-Ilustración 23..................................................................................................................................... 21
+OBJ-06 Gestionar pedidos	16
 
-Ilustración 24..................................................................................................................................... 22
+OBJ-07 Gestionar proveedores	16
 
-Ilustración 25..................................................................................................................................... 23
+DIAGRAMAS DE CASO DE USO	17
 
-Ilustración 26..................................................................................................................................... 24
+REQUERIMIENTO  FUNCIONALES	21
 
-Ilustración 27..................................................................................................................................... 24
+RF-00 iniciar DApp por identificación	21
 
-Ilustración 28..................................................................................................................................... 25
+RF-01 Registrar datos de clientes	22
 
-Ilustración 29..................................................................................................................................... 26
+RF-02 guardar datos del cliente	23
 
-Ilustración 30..................................................................................................................................... 27
+RF-03 Actualizar datos del cliente	23
 
-Ilustración 31..................................................................................................................................... 27
+RF-04 Eliminar datos de clientes	24
 
-Ilustración 32..................................................................................................................................... 28
+RF-05 Autentificación del cliente	24
 
-Ilustración 33..................................................................................................................................... 29
+RF-06 Registrar datos de usuario	25
 
-Ilustración 34..................................................................................................................................... 29
+RF-07 Verificar y confirmar datos de usuario	26
 
-Ilustración 35..................................................................................................................................... 30
+RF-08  Buscar datos de los usuario	27
 
-Ilustración 36..................................................................................................................................... 31
+RF-09 Guardar datos del usuario	27
 
-Ilustración 37..................................................................................................................................... 32
+RF-10 Actualizar datos del usuario	28
+
+RF-11 Eliminar datos usuario	29
+
+RF-12 autentificación del usuario	29
+
+RF-13  Registrar datos del diseño.	30
+
+RF-14  verificar datos del diseño.	31
+
+RF-15  Personalizar los diseños.	33
+
+RF-16 Guardar  datos de personalización del diseño.	34
+
+RF-17 Realizar el pedios que se diseño	34
+
+RF-18 Registrar datos de las ventas realizadas	35
+
+RF-19 Verificar y confirmar datos del pedido	35
+
+RF-20 Buscar Datos De Venta	36
+
+Rf-21 Actualizar Datos De Ventas	36
+
+RF-22 Eliminar Datos Ventas	37
+
+RF-23 Creación De Billetera	38
+
+RF-24 Visualización De Saldo	38
+
+RF-25 Transferencia De Tokens	39
+
+RF-26 Historial De Ventas	39
+
+RF-27 Registrar Y Acumular Los Tokens	40
+
+RF-28 Canjear Los Tokens	40
+
+RF-29 Expedir Facturas	41
+
+RF-26 Historial De Ventas	41
+
+RF-26 Historial De Ventas	42
+
+RF-26 Historial De Ventas	42
+
+RF-33 Cancelar Datos Del Pedido	43
+
+RF - 34 Registrar Datos De Proveedores	43
+
+RF-34 Registrar Datos De Proveedores	44
+
+RF-35 Verificación Y Confirmar Datos Del Proveedor	44
+
+RF-36 Guardar Datos Del Proveedor	45
+
+RF-37 Guardar Datos Del Proveedor	46
+
+RF - 38  Actualizar Datos De Proveedores	47
+
+Rf-39 Eliminar Datos De Proveedor	47
+
+REQUISITOS NO FUNCIONALES	48
+
+RESULTADOS	50
+
+CONCLUSIÓN	50
