@@ -1,0 +1,1 @@
+Bienvenido a la wiki de Diseño a medida esta paginas contienen toda la documentación general acercar de nuestro proyecto escolar que consiste en el desarrollo de un DApp y nosotras lo hemos desarrollado para una sastrería.
